@@ -35,7 +35,7 @@ KERNEL_MAKEOPTS := -C $(LINUX_DIR) \
 			M=$(SUBDIR) \
 			CC="$(TOOL_PATH)/$(CROSS_COMPILE)gcc" \
 			LD="$(TOOL_PATH)/$(CROSS_COMPILE)ld" \
-			ARCH="arm"
+			ARCH="$(ARCH)"
 
 all: module install
 
