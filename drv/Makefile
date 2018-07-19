@@ -18,6 +18,7 @@ QCA808X_FLAGS = \
                 -DIN_QCA808X_PHY	\
                 -DIN_PORTCONTROL	\
                 -DUK_MINOR_DEV=253	\
+                -DSSDK_STR="\"psdk\"" \
                 -DSHELL_DEV="\"qca-psdk\""\
                 -DQCA808X_PORTS_INFO	\
                 -DIN_PHY_I2C_MODE
