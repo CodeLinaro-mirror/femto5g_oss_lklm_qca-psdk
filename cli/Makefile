@@ -26,7 +26,7 @@ QCA808X_CLI_FLAGS = \
                 -DUK_IOCTL		\
                 -DSHELL_DEV="\"/dev/switch_qca808x\""	\
 		-DPROMPT_STR="\"psdk>\""                \
-		-DWELCOME_STR="\"welcome to psdk shell\""\
+		-DSSDK_STR="\"PSDK\""\
 		-DBUILD_DATE="\"$(BUILD_DATE)\""	\
 		-DVERSION="\"$(VER)\""
 
