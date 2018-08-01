@@ -17,16 +17,13 @@ BUILD_DATE :=$(shell date -u  +%F-%T)
 VER :="2.0.0"
 
 QCA808X_CLI_FLAGS = \
-		-DIN_PORTCONTROL	\
-                -DUK_MINOR_DEV=253	\
-                -DUSER_MODE		\
-                -DKVER32		\
-                -DUK_IF			\
-                -DIN_PORTCONTROL	\
-                -DUK_IOCTL		\
-                -DSHELL_DEV="\"/dev/switch_qca808x\""	\
-		-DPROMPT_STR="\"psdk>\""                \
-		-DSSDK_STR="\"PSDK\""\
+		-DUSER_MODE		\
+		-DKVER32		\
+		-DUK_IF			\
+		-DUK_MINOR_DEV=253	\
+		-DSHELL_DEV="\"/dev/switch_qca808x\""	\
+		-DPROMPT_STR="\"psdk>\""		\
+		-DSSDK_STR="\"PSDK\""			\
 		-DBUILD_DATE="\"$(BUILD_DATE)\""	\
 		-DVERSION="\"$(VER)\""
 

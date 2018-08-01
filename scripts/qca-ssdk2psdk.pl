@@ -119,10 +119,8 @@ sub qca808x_drv_spec_copy {
 		"include/sal/os/linux/aos_timer_pvt.h",
 		"include/sal/os/aos_timer.h",
 		"include/sal/sd/linux/uk_interface/sw_api_ks.h",
-		"include/sal/sd/sd.h",
 		"include/hsl/hsl_lock.h",
 		"include/hsl/phy/qca808x_phy.h",
-		"include/hsl/phy/hsl_phy.h",
 		"include/hsl/hsl_port_prop.h",
 		"include/hsl/scomphy/scomphy_init.h",
 		"include/hsl/scomphy/scomphy_reg_access.h",
@@ -132,13 +130,11 @@ sub qca808x_drv_spec_copy {
 		"include/common/aos_head.h",
 		"include/common/sw_config.h",
 		"include/init/ssdk_phy_i2c.h",
-		"include/init/ssdk_plat.h",
 		"include/api/api_access.h",
 		"include/api/sw_api.h",
 		"src/sal/sd/linux/uk_interface/sw_api_ks_ioctl.c",
 		"src/hsl/hsl_port_prop.c",
 		"src/hsl/phy/qca808x_phy.c",
-		"src/hsl/phy/hsl_phy.c",
 		"src/hsl/hsl_lock.c",
 		"src/hsl/hsl_api.c",
 		"src/hsl/scomphy/scomphy_init.c",
@@ -155,7 +151,6 @@ sub qca808x_cli_spec_copy {
 	my @files2copy = (
 		"include/fal/fal_uk_if.h",
 		"include/fal/fal_type.h",
-		"include/fal/fal_init.h",
 		"include/shell/shell_config.h",
 		"include/shell/shell_lib.h",
 		"include/shell/shell.h",
@@ -173,7 +168,6 @@ sub qca808x_cli_spec_copy {
 		"src/shell/shell_lib.c",
 		"src/sal/sd/linux/uk_interface/sw_api_us_ioctl.c",
 		"src/fal_uk/fal_uk_if.c",
-		"src/fal_uk/fal_init.c"
 	);
 	qca808x_copy_spec_files($src, $dst, \@files2copy);
 

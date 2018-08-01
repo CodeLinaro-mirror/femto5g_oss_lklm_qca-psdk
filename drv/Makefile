@@ -10,18 +10,15 @@ QCA808X_INCLUDES = \
 		   -I$(SUBDIR)/include/osal
 
 QCA808X_FLAGS = \
-                -DKVER32		\
-                -DUK_IF			\
-                -DKERNEL_MODULE		\
-                -DAPI_LOCK		\
-                -DSCOMPHY		\
-                -DIN_QCA808X_PHY	\
-                -DIN_PORTCONTROL	\
-                -DUK_MINOR_DEV=253	\
-                -DSSDK_STR="\"psdk\"" \
-                -DSHELL_DEV="\"qca-psdk\""\
-                -DQCA808X_PORTS_INFO	\
-                -DIN_PHY_I2C_MODE
+		-DKVER32		\
+		-DUK_IF			\
+		-DKERNEL_MODULE		\
+		-DAPI_LOCK		\
+		-DUK_MINOR_DEV=253	\
+		-DSSDK_STR="\"psdk\""	\
+		-DSHELL_DEV="\"qca-psdk\""\
+		-DQCA808X_PORTS_INFO	\
+		-DIN_PHY_I2C_MODE
 ccflags-y += $(QCA808X_INCLUDES) $(QCA808X_FLAGS)
 
 # Kernel module compilation - part 2
