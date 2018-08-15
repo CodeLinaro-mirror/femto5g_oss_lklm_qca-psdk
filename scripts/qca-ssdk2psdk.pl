@@ -134,7 +134,6 @@ sub qca808x_drv_spec_copy {
 		"include/api/sw_api.h",
 		"src/sal/sd/linux/uk_interface/sw_api_ks_ioctl.c",
 		"src/hsl/hsl_port_prop.c",
-		"src/hsl/phy/qca808x_phy.c",
 		"src/hsl/hsl_lock.c",
 		"src/hsl/hsl_api.c",
 		"src/hsl/scomphy/scomphy_init.c",
