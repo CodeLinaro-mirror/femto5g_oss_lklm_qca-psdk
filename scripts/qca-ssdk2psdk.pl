@@ -137,8 +137,7 @@ sub qca808x_drv_spec_copy {
 		"src/hsl/hsl_lock.c",
 		"src/hsl/hsl_api.c",
 		"src/hsl/scomphy/scomphy_init.c",
-		"src/hsl/scomphy/scomphy_reg_access.c",
-		"src/init/ssdk_phy_i2c.c"
+		"src/hsl/scomphy/scomphy_reg_access.c"
 	);
 
 	qca808x_copy_spec_files($src, $dst, \@files2copy);
